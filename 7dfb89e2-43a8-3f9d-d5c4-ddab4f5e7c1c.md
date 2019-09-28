@@ -17,7 +17,7 @@ private NumberFormatInfo GetFormatter()
 Type: <a href="http://msdn2.microsoft.com/en-us/library/2xdwt6xx" target="_blank">NumberFormatInfo</a><br />The default number formatter.
 
 ## Remarks
-This method returns the default number formatter, which is based on default culture..
+This method returns the default number formatter, which is based on default culture.
 
 ## See Also
 
