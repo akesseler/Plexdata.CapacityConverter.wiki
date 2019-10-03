@@ -3,7 +3,7 @@
 
 Returns an object that provides formatting services for the specified type.
 
-**Namespace:**&nbsp;<a href="4b225805-39bf-1877-8745-4fad2cb6a25b">Plexdata.Formatters</a><br />**Assembly:**&nbsp;Plexdata.CapacityConverter (in Plexdata.CapacityConverter.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="4b225805-39bf-1877-8745-4fad2cb6a25b">Plexdata.Formatters</a><br />**Assembly:**&nbsp;Plexdata.CapacityConverter (in Plexdata.CapacityConverter.dll) Version: 1.0.1
 
 ## Syntax
 
